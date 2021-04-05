@@ -1,20 +1,29 @@
-# Project plan - Genome analysis
-
-In this project I will recreate some of the genome analyses made in the study "". The purpose is to create a complete genome of the bacterium; Leptospirillum ferriphilum and to characterise it's behaviours and how it adapts to the environment which it lives in.  
-
-investigate the biomining potential of the bacterium; Leptospirillum ferriphilum. Which is a bacterium that can oxidize iron in acidic and metal-rich environments. _Questions to answer?_
-
-## Analyses and methods
-
-First, a complete genome for the bacteria; Leptospirillum ferriphilum will be assembled using PacBio data from the study.  
-
-For the annotation of the genome, a sofware called Prokka will be used.
-
 ● What is the aim of your project? What question(s) do you want to answer with your
 research?
+
+In this project I will recreate some of the genome analyses made in the study "". The purpose is to create a complete genome of the bacterium; _Leptospirillum ferriphilum_ and to characterise it's behaviours and how it adapts to the environment which it lives in. _L. ferriphilum_ can oxidize iron in acidic and metal-rich environments and therefore, it is interesting to investigate it's biomining potential.
+
+ _Questions to answer?_
+
+## Analyses and methods
 ● What type of analyses will you perform in order to answer these questions? And in
 which order? Which softwares will you use? Are there any time bottlenecks? If so,
 can you identify any analyses that will require longer times?
+
+First, a complete genome of _L. ferriphilum_ the will be assembled using PacBio sequence data from the study.  
+
+For the annotation of the genome, a sofware called Prokka will be used.
+
+Basic analyses:
+● Genome assembly of PacBio reads.
+● Assembly quality assessment.
+● Structural and functional annotation.
+● Synteny comparison with a closely related genome
+● Reads preprocessing: trimming + quality check (before and after)
+● Mapping and counting RNA-seq reads, and analysing differential expression.
+
+
+
 ● What is the time frame for your project? Can you define some time checkpoints for
 when you should have finished certain analyses? When do you need to have finished
 running all the softwares so you can start to analyze the data?
