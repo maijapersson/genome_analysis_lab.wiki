@@ -10,9 +10,9 @@ In this project I will recreate some of the genome analyses made in the study ""
 which order? Which softwares will you use? Are there any time bottlenecks? If so,
 can you identify any analyses that will require longer times?
 
-First, a complete genome of _L. ferriphilum_ the will be assembled using PacBio sequence data from the study.  
+First, a complete genome of _L. ferriphilum_ will be assembled using PacBio sequence data from the study. For this, the sofware **Canu** will be used since it is appropriate for long-read data. To avoid problems with low quality reads the option "stopOnReadQuality" will be set to false.
 
-For the annotation of the genome, a sofware called Prokka will be used.
+For the structural annotation of the genome, a sofware called Prokka will be used.
 
 Basic analyses:
 ● Genome assembly of PacBio reads.
