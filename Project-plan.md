@@ -11,18 +11,18 @@ which order? Which softwares will you use? Are there any time bottlenecks? If so
 can you identify any analyses that will require longer times?
 
 _Reads quality control? is it necessary?_
+### Genome assembly of PacBio reads and quality assessment
+First, a complete genome of _L. ferriphilum_ will be assembled using PacBio sequence data from the study. For this, the sofware **Canu** will be used since it is appropriate for long-read data. To avoid problems with low quality reads the option "stopOnReadQuality" will be set to false when doing the assembly. This step will probably take the longest time to perform (~ 12 h) and therefore I will choose to make this analysis first and also use batch job to ensure that the analysis does not stop running when logged out of Uppmax. The assembly will then be evaluated using **QUAST**.
 
-First, a complete genome of _L. ferriphilum_ will be assembled using PacBio sequence data from the study. For this, the sofware **Canu** will be used since it is appropriate for long-read data. To avoid problems with low quality reads the option "stopOnReadQuality" will be set to false when doing the assembly. This step will probably take the longest time to perform (~ 12 h) and therefore I will choose to make this analysis first and also use batch job to ensure that the analysis does not stop running when logged out of Uppmax. 
+### Structural and functional annotation
+For the structural and functional annotation of the genome, a sofware called **Prokka** will be used. 
 
-The assembly will then be evaluated using **QUAST**. For the structural and functional annotation of the genome, a sofware called Prokka will be used. A synteny comparison between the genome and another strain genome will also be made. This will be done using blastn and visualization using MUMerplot or ...
+### Synteny comparison 
+A synteny comparison between the assembled genome and another strain genome ([YSK](https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP007243.1)) will also be made. The comparison will be done using **blastn** and then the results will be visualized using **Artemis Comparison Tool (ACT)**.
 
 Basic analyses:
-● Genome assembly of PacBio reads.
-● Assembly quality assessment.
-● Structural and functional annotation.
-● Synteny comparison with a closely related genome
-● Reads preprocessing: trimming + quality check (before and after)
-● Mapping and counting RNA-seq reads, and analysing differential expression.
+* Reads preprocessing: trimming + quality check (before and after)
+* Mapping and counting RNA-seq reads, and analysing differential expression.
 
 
 
