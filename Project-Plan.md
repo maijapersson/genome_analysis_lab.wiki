@@ -23,7 +23,7 @@ A synteny comparison between the assembled genome and another strain genome ([YS
 The first step will be to evaluate the quality of the RNA-sequence data from the study. This will be done by using **FastQC** and then the reads will be trimmed using **Trimmomatic**. According to the paper a file for adapters was used (TruSeq3-PE.fa) when running **Trimmomatic**. After the trimming is done, the quality of the reads will be checked one more time.
 
 ### Mapping and counting RNA-seq reads, and analysing differential expression.
-BWA or Tophat
+After preprocessing the RNA-seq reads I will map and count the reads. BWA or Tophat
 
 ## Time plan
 
