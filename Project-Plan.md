@@ -26,7 +26,7 @@ The first step will be to evaluate the quality of the RNA-sequence data from the
 After preprocessing the RNA-seq reads I will map and count the reads. BWA or Tophat
 
 ## Time plan
-
+![time plan](https://github.com/maijapersson/genome_analysis_lab/blob/main/time.PNG)
 ● What is the time frame for your project? Can you define some time checkpoints for
 when you should have finished certain analyses? When do you need to have finished
 running all the softwares so you can start to analyze the data?
