@@ -10,9 +10,13 @@ In this project I will recreate some of the genome analyses made in the study ""
 which order? Which softwares will you use? Are there any time bottlenecks? If so,
 can you identify any analyses that will require longer times?
 
-First, a complete genome of _L. ferriphilum_ will be assembled using PacBio sequence data from the study. For this, the sofware **Canu** will be used since it is appropriate for long-read data. To avoid problems with low quality reads the option "stopOnReadQuality" will be set to false.
+_Reads quality control? is it necessary?_
 
-For the structural annotation of the genome, a sofware called Prokka will be used.
+First, a complete genome of _L. ferriphilum_ will be assembled using PacBio sequence data from the study. For this, the sofware **Canu** will be used since it is appropriate for long-read data. To avoid problems with low quality reads the option "stopOnReadQuality" will be set to false when doing the assembly. This step will probably take the longest time to perform (~ 12 h) and therefore I will choose to make this analysis first and also use batch job to ensure that the analysis does not stop running when logged out of Uppmax. 
+
+The assembly will then be evaluated using **QUAST**. For the structural and functional annotation of the genome, a sofware called Prokka will be used. A synteny comparison between the genome and another closely related genome will also be made. This will be done using blastn
+
+[Candidatus Nitrospira inopinata (bacteria)](https://www.ncbi.nlm.nih.gov/assembly/GCA_001458695.1 )
 
 Basic analyses:
 ● Genome assembly of PacBio reads.
@@ -27,7 +31,9 @@ Basic analyses:
 ● What is the time frame for your project? Can you define some time checkpoints for
 when you should have finished certain analyses? When do you need to have finished
 running all the softwares so you can start to analyze the data?
+
 ● What types of data will you be handling? How much space do you need in order to
 store the data? (You might not know that in advance, but pay attention to this as you
 work and manage your available space!)
+
 ● How will you organize your data? (see “Project Organization”)
