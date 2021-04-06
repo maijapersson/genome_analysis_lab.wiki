@@ -24,11 +24,13 @@ Basic analyses:
 * Reads preprocessing: trimming + quality check (before and after)
 * Mapping and counting RNA-seq reads, and analysing differential expression.
 
-
+## Time plan
 
 ● What is the time frame for your project? Can you define some time checkpoints for
 when you should have finished certain analyses? When do you need to have finished
 running all the softwares so you can start to analyze the data?
+
+## Data handling and organization
 
 ● What types of data will you be handling? How much space do you need in order to
 store the data? (You might not know that in advance, but pay attention to this as you
