@@ -20,9 +20,11 @@ For the structural and functional annotation of the genome, a sofware called **P
 ### Synteny comparison 
 A synteny comparison between the assembled genome and another strain genome ([YSK](https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP007243.1)) will also be made. The comparison will be done using **blastn** and then the results will be visualized using **Artemis Comparison Tool (ACT)**.
 
-Basic analyses:
-* Reads preprocessing: trimming + quality check (before and after)
-* Mapping and counting RNA-seq reads, and analysing differential expression.
+### Reads preprocessing: trimming + quality check (before and after)
+The first step will be to evaluate the quality of the RNA-sequence data. This will be done by using **FastQC** and then the reads will be trimmed using **Trimmomatic**. After the trimming is done, the quality of the reads will be checked one more time.
+
+### Mapping and counting RNA-seq reads, and analysing differential expression.
+
 
 ## Time plan
 
