@@ -10,7 +10,6 @@ In this project I will recreate some of the genome analyses made in the study ""
 which order? Which softwares will you use? Are there any time bottlenecks? If so,
 can you identify any analyses that will require longer times?
 
-_Reads quality control? is it necessary?_
 ### Genome assembly of PacBio reads and quality assessment
 First, a complete genome of _L. ferriphilum_ will be assembled using PacBio sequence data from the study. For this, the sofware **Canu** will be used since it is appropriate for long-read data. To avoid problems with low quality reads the option "stopOnReadQuality" will be set to false when doing the assembly. This step will probably take the longest time to perform (~ 12 h) and therefore I will choose to make this analysis first and also use batch job to ensure that the analysis does not stop running when logged out of Uppmax. The assembly will then be evaluated using **QUAST**.
 
@@ -21,10 +20,10 @@ For the structural and functional annotation of the genome, a sofware called **P
 A synteny comparison between the assembled genome and another strain genome ([YSK](https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP007243.1)) will also be made. The comparison will be done using **blastn** and then the results will be visualized using **Artemis Comparison Tool (ACT)**.
 
 ### Reads preprocessing: trimming + quality check (before and after)
-The first step will be to evaluate the quality of the RNA-sequence data. This will be done by using **FastQC** and then the reads will be trimmed using **Trimmomatic**. After the trimming is done, the quality of the reads will be checked one more time.
+The first step will be to evaluate the quality of the RNA-sequence data. This will be done by using **FastQC** and then the reads will be trimmed using **Trimmomatic**. According to the paper a file for adapters was used (TruSeq3-PE.fa) when running **Trimmomatic**. After the trimming is done, the quality of the reads will be checked one more time.
 
 ### Mapping and counting RNA-seq reads, and analysing differential expression.
-
+BWA or Tophat
 
 ## Time plan
 
