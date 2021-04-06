@@ -14,9 +14,7 @@ _Reads quality control? is it necessary?_
 
 First, a complete genome of _L. ferriphilum_ will be assembled using PacBio sequence data from the study. For this, the sofware **Canu** will be used since it is appropriate for long-read data. To avoid problems with low quality reads the option "stopOnReadQuality" will be set to false when doing the assembly. This step will probably take the longest time to perform (~ 12 h) and therefore I will choose to make this analysis first and also use batch job to ensure that the analysis does not stop running when logged out of Uppmax. 
 
-The assembly will then be evaluated using **QUAST**. For the structural and functional annotation of the genome, a sofware called Prokka will be used. A synteny comparison between the genome and another closely related genome will also be made. This will be done using blastn
-
-[Candidatus Nitrospira inopinata (bacteria)](https://www.ncbi.nlm.nih.gov/assembly/GCA_001458695.1 )
+The assembly will then be evaluated using **QUAST**. For the structural and functional annotation of the genome, a sofware called Prokka will be used. A synteny comparison between the genome and another strain genome will also be made. This will be done using blastn and visualization using MUMerplot or ...
 
 Basic analyses:
 ● Genome assembly of PacBio reads.
