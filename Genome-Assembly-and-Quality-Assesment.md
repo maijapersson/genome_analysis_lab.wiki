@@ -1,5 +1,5 @@
 ## Method
 
-## Results
+## Result
 
 ## Discussion
