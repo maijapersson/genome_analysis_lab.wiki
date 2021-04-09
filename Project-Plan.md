@@ -19,7 +19,7 @@ The first step will be to evaluate the quality of the RNA-sequence data from the
 After preprocessing the RNA-seq reads they will be mapped and counted. **BWA** will be used for the mapping and the sofware will run for approximetly 5 h. For this analysis I will therefore also use a batch job. The counting of reads will be done using **HTSeq**, which will take around 8 hours. Then, for the differential expression anaysis the R-package **DESeq2** will be used. The installation of the package might take a while and therefore, I will begin the installation when I have submitted the BWA batch job. 
 
 ## Time plan
-![time plan](https://github.com/maijapersson/genome_analysis_lab/blob/main/time_plan.PNG)
+![time plan](https://github.com/maijapersson/genome_analysis_lab/blob/main/time_plan1.PNG)
 
 ## Data handling and organization
 
