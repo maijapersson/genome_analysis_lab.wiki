@@ -22,6 +22,7 @@ After preprocessing the RNA-seq reads they will be mapped and counted. **BWA** w
 ![time plan](https://github.com/maijapersson/genome_analysis_lab/blob/main/time_plan1.PNG)
 
 ## Data handling and organization
+![data organization](data_organization.PNG)
 
 ● What types of data will you be handling? How much space do you need in order to
 store the data? (You might not know that in advance, but pay attention to this as you
