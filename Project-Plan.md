@@ -24,6 +24,8 @@ After preprocessing the RNA-seq reads they will be mapped and counted. **BWA** w
 ## Data handling and organization
 ![data organization](https://github.com/maijapersson/genome_analysis_lab/blob/main/data_organization1.PNG)
 
+The data is organized in to 3 main directories, one for all code, one for the results from the analyses and one data directory where all the data is kept.
+
 ● What types of data will you be handling? How much space do you need in order to
 store the data? (You might not know that in advance, but pay attention to this as you
 work and manage your available space!)
