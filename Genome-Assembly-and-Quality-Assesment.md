@@ -17,4 +17,6 @@ The result from the canu assembly generated 3 contigs with a total length of 2,6
 
 ![quality](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/01_genome_assembly/quality_quast/contig_comparison.PNG)
 
+![mummerplot](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/01_genome_assembly/quality_quast/mummer.png)
+
 ## Discussion
