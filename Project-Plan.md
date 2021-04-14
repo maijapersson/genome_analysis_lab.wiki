@@ -26,8 +26,4 @@ After preprocessing the RNA-seq reads they will be mapped and counted. **BWA** w
 
 The data is organized in to 3 main directories, one for all code, one for the results from the analyses and one data directory where all the data is kept.
 
-● What types of data will you be handling? How much space do you need in order to
-store the data? (You might not know that in advance, but pay attention to this as you
-work and manage your available space!)
-
-● How will you organize your data? (see “Project Organization”)
+Through the project I will handle PacBio data (DNA long reads) that are stored in a .fastq.gz format. This data is stored at uppmax and requires almost 10 Gb of space. The RNA-seq data is also stored at uppmax and requires around 25 Gb of space. The amount of space needed to store the results from the analysis is not estimated at this point. 
