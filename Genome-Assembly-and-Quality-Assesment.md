@@ -6,7 +6,7 @@ The assembly was created using the program canu which was accessed through Uppma
 
 Since the estimated running time was 12 hours the command was submitted as a batch job where 2 cores where requested.
 
-### Quality assemsment
+### Quality assesment
 To analyze the quality of the assembly I first used the program called quast by running this command:
 
 `quast.py -o analyses/01_genome_assembly/quality_quast -R data/raw_data/reference/OBMB01.fasta --threads 1 analyses/01_genome_assembly/assembly_canu/assembly.contigs.fasta
