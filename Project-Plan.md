@@ -6,7 +6,7 @@ The analyses will be made in the order which they are presented.
 ### Genome assembly of PacBio reads and quality assessment
 First, a complete genome of _L. ferriphilum_ will be assembled using PacBio sequence data from the study. For this, the sofware **Canu** will be used since it is appropriate for long-read data. To avoid problems with low quality reads the option "stopOnReadQuality" will be set to false when doing the assembly. This step will probably take the longest time to perform (~ 12 h) and therefore I will choose to make this analysis first and also use batch job to ensure that the analysis continues when logged out of Uppmax. The qulity of the assembly will then be evaluated using **QUAST**, which will take around 15 minutes to run.
 
-Using **MUMerplot** I will compare my assembly with the assembly from the report.
+Using **MUMmerplot** I will compare my assembly with the assembly from the report.
 
 ### Structural and functional annotation
 For the structural and functional annotation of the genome, a sofware called **Prokka** will be used. This analysis will take approximetly 5 minutes.
