@@ -5,3 +5,4 @@
 ## 2021-04-14
 * The assembly was done so I could do the quality assesment. 
 * First, I used quast and then I also used MUMmerplot to evaluate the assembly.
+* I started writing the method and results section for the genome assembly and quality assesment.
