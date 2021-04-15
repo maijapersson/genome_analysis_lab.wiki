@@ -9,8 +9,9 @@ Since the estimated running time was 12 hours the command was submitted as a bat
 ### Quality assesment
 To analyze the quality of the assembly I first used the program called quast by running this command:
 
-`quast.py -o analyses/01_genome_assembly/quality_quast -R data/raw_data/reference/OBMB01.fasta --threads 1 analyses/01_genome_assembly/assembly_canu/assembly.contigs.fasta
-` 
+``quast.py -o analyses/01_genome_assembly/quality_quast -R data/raw_data/reference/OBMB01.fasta --threads 1 analyses/01_genome_assembly/assembly_canu/assembly.contigs.fasta
+``
+
 Then, I also used MUMmer to create a plot of how the contigs aligned with the contigs from the paper. 
 
 `mummer -b -c -mum data/raw_data/reference analyses/01_genome_assembly/assembly.contigs.fasta > analyses/01_genome_assembly/quality_quast/mummer.mums`
