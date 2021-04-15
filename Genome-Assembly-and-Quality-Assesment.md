@@ -16,6 +16,7 @@ To analyze the quality of the assembly I first used the program called quast by 
 The result from the canu assembly generated 3 contigs with a total length of 2,658,624 bp. This can be compared to the assembly results from the paper. They had 2 contigs, one contig with a length of 2,569,357 bp and the other with a length of 41,141 bp.
 
 ![quality](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/01_genome_assembly/quality_quast/contig_comparison.PNG)
+_Figure 1: One of the plots from the report that showed the results from the quast analysis._
 
 ![mummerplot](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/01_genome_assembly/quality_quast/mummer.png)
 
