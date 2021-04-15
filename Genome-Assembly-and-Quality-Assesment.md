@@ -11,6 +11,11 @@ To analyze the quality of the assembly I first used the program called quast by 
 
 `quast.py -o analyses/01_genome_assembly/quality_quast -R data/raw_data/reference/OBMB01.fasta --threads 1 analyses/01_genome_assembly/assembly_canu/assembly.contigs.fasta
 ` 
+Then, I also used MUMmer to create a plot of how the contigs aligned with the contigs from the paper. 
+
+`mummer -b -c -mum data/raw_data/reference analyses/01_genome_assembly/assembly.contigs.fasta > analyses/01_genome_assembly/quality_quast/mummer.mums`
+
+`mummerplot -R data/raw_data/reference -Q analyses/01_genome_assembly/assembly.contigs.fasta --png -p mummer analyses/01_genome_assembly/quality_quast/mummer.mums`
 
 ## Result
 The result from the canu assembly generated 3 contigs with a total length of 2,658,624 bp. This can be compared to the assembly results from the paper. They had 2 contigs, one contig with a length of 2,569,357 bp and the other with a length of 41,141 bp.
