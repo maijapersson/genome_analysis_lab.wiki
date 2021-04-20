@@ -9,3 +9,8 @@
 
 ## 2021-04-15
 * Used prokka to make a structural and functional annotation.
+
+## 2021-04-20
+* Used balstn to align the YSK genome with my contigs. From that, I retrived a dot plot which visualized the alignment of the sequences.
+* I worked on my github wiki, creating a new page for the synteny comparison and also I filled in some more info in the genome assembly and annotation pages.
+* I tried downloading ACT, however I could not run the program locally on my computer. If I have time over, I will try to run the program on Uppmax instead.
