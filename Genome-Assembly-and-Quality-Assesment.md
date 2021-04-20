@@ -19,11 +19,11 @@ Then, I also used MUMmer to create a plot of how the contigs aligned with the co
 `$ mummerplot -R data/raw_data/reference -Q analyses/01_genome_assembly/assembly.contigs.fasta --png -p mummer analyses/01_genome_assembly/quality_quast/mummer.mums`
 
 ## Result
-The result from the canu assembly generated 3 contigs with a total length of 2,658,624 bp. This can be compared to the assembly results from the paper. They had 2 contigs, one contig with a length of 2,569,357 bp and the other with a length of 41,141 bp.
+The result from the canu assembly generated 3 contigs with a total length of 2,658,624 bp. Out of the three contigs, one was considerbaly much longer than the other two. The longest contig was 2,571,483 bp long. This can be compared to the assembly results from the paper. They had 2 contigs, one contig with a length of 2,569,357 bp and the other with a length of 41,141 bp.
 
 ![quality](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/01_genome_assembly/quality_quast/contig_comparison.PNG)
 
-_Figure 1: One of the plots from the report that showed the results from the quast analysis._
+_Figure 1: One of the plots from the pdf report that showed the results from the quast analysis._
 
 ![mummerplot](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/01_genome_assembly/quality_quast/mummer.png)
 
