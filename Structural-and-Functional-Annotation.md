@@ -7,7 +7,7 @@ In the command I specify the output directory, prefix of the prokka resulting fi
 
 ## Result
 
-_Table 1: Results from prokka text file. Shows number of coding sequences, tRNA sequences, rRNA sequences and tmRNA sequences._
+_Table 1: Results from prokka text file. Shows number of coding sequences, repeat-regions, tRNA, rRNA and tmRNA sequences._
 | Prokka results |  |
 | --- | --- |
 | CDS | 2620 |
