@@ -7,7 +7,7 @@ In the command I specify the output directory, prefix of the prokka resulting fi
 
 ## Result
 
-_Table 1: Results in summarized text file from prokka. Shows number of coding sequences, tRNA sequences, rRNA sequences and tmRNA sequences._
+_Table 1: Results from prokka text file. Shows number of coding sequences, tRNA sequences, rRNA sequences and tmRNA sequences._
 | Prokka results |  |
 | --- | --- |
 | CDS | 2620 |
@@ -18,5 +18,7 @@ _Table 1: Results in summarized text file from prokka. Shows number of coding se
 The results in Table 1 can be compared to the annotation results from the article. They annotated 2541 genes in total; 6 rRNA genes, 48 tRNA genes, 1 tmRNA gene and 2486 protein encoding genes.
 
 ![annotation_igv](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/02_annotation/annotation.PNG)
+
+_Figure 1: A short sequence from the annotation visualization using IGV. The figure shows 5 different protein sequences, some which are hypotetical proteins, e.g NDLFIHCL_01324 and some which has been annotated with names and functions, like acrA._
 
 ## Discussion
