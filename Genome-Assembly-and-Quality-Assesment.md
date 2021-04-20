@@ -12,9 +12,9 @@ To analyze the quality of the assembly I first used the program called **quast**
 `$ quast.py -o analyses/01_genome_assembly/quality_quast -R data/raw_data/reference/OBMB01.fasta --threads 1 analyses/01_genome_assembly/assembly_canu/assembly.contigs.fasta
 `
 
-In the command I specified the reference genome, called OBMB01.fasta and the assembly file (assembly.contigs.fasta) inorder to make the comparison. 
+In the command I specified the reference genome which was the resulting genome from the study, called OBMB01.fasta and the assembly file (assembly.contigs.fasta) inorder to make the comparison. 
 
-Then, I also used **MUMmer** to create a plot of how my contigs aligned with the contigs from the paper. 
+Then, I also used **MUMmer** to create a plot of how my contigs aligned with the genome from the paper. 
 
 `$ mummer -b -c -mum data/raw_data/reference analyses/01_genome_assembly/assembly.contigs.fasta > analyses/01_genome_assembly/quality_quast/mummer.mums`
 
@@ -30,5 +30,7 @@ The result from the canu assembly generated 3 contigs with a total length of 2,6
 _Figure 1: One of the plots from the [pdf report](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/01_genome_assembly/quality_quast/report.pdf) that showed the results from the quast analysis._
 
 ![mummerplot](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/01_genome_assembly/quality_quast/mummer.png)
+
+_Figure 2: MUMmer-plot that shows the alignment between the reference genome and the contigs from my assembly._
 
 ## Discussion
