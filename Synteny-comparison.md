@@ -1,7 +1,8 @@
 ## Method
 ## Result
-The blastn search resulted in 92.82% sequence identity between the ysk strain and contig 1 from my assembly. Contig 2 and 3 had no similarity to ysk. A dot plot was also generated.
+The blastn search resulted in 92.82% sequence identity between the YSK strain and contig 1 from my assembly. Contig 2 and 3 had no similarity to YSK. A dot plot was also generated.
 
-
+![synteny_ysk](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/02_annotation/dot_plot_ysk.png)
+_Figure 1: Alignment result between the YSK genome (NCBI Reference Sequence: NZ_CP007243.1) and contig 1. The YSK genome is shown along the y-axis and contig 1 along the x-axis of the dot plot._
 
 ## Discussion
