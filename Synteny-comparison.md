@@ -1,4 +1,6 @@
 ## Method
+The synteny comparison was made between a previously available genome of _L. ferriphilum_ from a strain called YSK and the [assembly](https://github.com/maijapersson/genome_analysis_lab/wiki/Genome-Assembly-and-Quality-Assesment) which I made. Using **blastn**, I aligned the assembly.contigs.fasta file with the YSK genome. 
+
 ## Result
 The blastn search resulted in 92.82% sequence identity between the YSK strain and contig 1 from my assembly. Contig 2 and 3 had no similarity to YSK. A dot plot was also generated.
 
