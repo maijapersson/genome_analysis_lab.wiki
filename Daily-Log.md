@@ -14,3 +14,6 @@
 * Used balstn to align the YSK genome with my contigs. From that, I retrived a dot plot which visualized the alignment of the sequences.
 * I worked on my github wiki, creating a new page for the synteny comparison and also I filled in some more info in the genome assembly and annotation pages.
 * I tried downloading ACT, however I could not run the program locally on my computer. If I have time over, I will try to run the program on Uppmax instead.
+
+## 2021-04-23
+* I used FastQC for checking the quality of the RNA-seq reads both before and after trimming. I also used Trimmomatic to do the trimming. This was only done on 2 file, not all 20 files. Instead of using my own trimmed files I will use the ones that was already available at uppmax. 
