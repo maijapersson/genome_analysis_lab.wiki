@@ -22,6 +22,10 @@ After doing the trimming I checked the quality of the output files from Trimmoma
 
 _Figure 1: Quality results of the reads before trimming._
 
+
+***
+
+
 ![quality_after](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/03_preprocessing/fastqc_result_after.PNG)
 
 _Figure 2: Quality results of the reads after trimming. This plot is from the output file ERR2036629_1P.fq.gz_
