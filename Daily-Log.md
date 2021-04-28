@@ -17,3 +17,7 @@
 
 ## 2021-04-23
 * I used FastQC for checking the quality of the RNA-seq reads both before and after trimming. I also used Trimmomatic to do the trimming. This was only done on 2 file, not all 20 files. Instead of using my own trimmed files I will use the ones that was already available at uppmax. 
+
+## 2021-04-28
+* A script for the RNA mapping was done. I used bwa and samtools to get my files in .bam format.
+ 
