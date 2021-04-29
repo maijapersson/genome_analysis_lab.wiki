@@ -3,11 +3,11 @@
 The mapping was done using **BWA**. [The script](https://github.com/maijapersson/genome_analysis_lab/blob/main/code/08_mapping_bwa.sh) was submitted as a batch job.
 
 ### Counting
-To count the RNA reads I used **HTSeq**. The first step was to get rid of the nucleotide sequences in the .gff file from the prokka analysis. First the line in which the nucleotide sequence started was detected by using this command:
+To count the RNA reads I used **HTSeq**. The first step was to get rid of the nucleotide sequences in the .gff file from the prokka analysis. The line number in which the nucleotide sequence started was detected by using this command:
 
 `$ grep -n FASTA analyses/02_annotation/prokka/annotation.gff`
 
-Then I used _head_ to transfer the protein information into a new file.
+With the results from _grep_ I used _head_ to transfer the protein information into a new file.
 
 `$ head --lines=2681 analyses/02_annotation/prokka/annotation.gff > analyses/04_mapping_counting/annotation_wo_ns.gff`
 
