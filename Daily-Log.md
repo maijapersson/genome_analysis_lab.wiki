@@ -20,4 +20,12 @@
 
 ## 2021-04-28
 * A script for the RNA mapping was done. I used bwa and samtools to get my files in .bam format.
+
+## 2021-04-29
+* I mapped the last 3 files using bwa. All .bam file are now in /proj/g2021012/nobackup/work/mape0100.
+* I started writing the script for HTSeq but did not finish. For this, I cropped out the nucleotide sequences in the .gff file.   
+
+Plan for next time: 
+* Index .bam files using samtools. 
+* Run htseq, one job per file.
  
