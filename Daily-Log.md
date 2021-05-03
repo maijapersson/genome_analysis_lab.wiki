@@ -28,4 +28,8 @@
 Plan for next time: 
 * Index .bam files using samtools. 
 * Run htseq, one job per file.
+
+## 2021-05-03
+* I did the RNA counting using HTSeq. 
+* I began trying out the differential expression analysis with DESeq. 
  
