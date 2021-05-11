@@ -18,7 +18,7 @@ Before using HTSeq I indexed the .sorted.bam files by using _samtools index_ whi
 For the HTSeq analysis I first used the .sorted.bam files corresponding to the continous culture to do the couting and then I did the counting for the batch culture. Each file was submitted as a separate batch job and [the script](https://github.com/maijapersson/genome_analysis_lab/blob/main/code/09_counting_htseq.sh) outputs one .txt file with the counting results for each file.
 
 ### Differential expression analysis
-For this, the R-package **DESeq2** was used. 
+For this, the R-package **DESeq2** was used. The code for the analysis was done on Uppmax, [the script](https://github.com/maijapersson/genome_analysis_lab/blob/main/code/10_deseq.R) with the R-code _generated two plots_.
 
 ## Result
 
