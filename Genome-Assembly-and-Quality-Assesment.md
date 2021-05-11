@@ -34,3 +34,6 @@ _Figure 1: One of the plots from the [pdf report](https://github.com/maijapersso
 _Figure 2: MUMmer-plot that shows the alignment between the reference genome and the contigs from my assembly._
 
 ## Discussion
+The length of contig 1 (the longest contig) and the longest contig from the paper (reference) was pretty similar. The quast analysis aligned contig 1 to the longest contig from the paper with high similarity since both lines for those contigs in Figure 1 align with each other fully.   
+
+This would mean that the genome assembly went well and that contig 1 can be used further in the analysis steps as a genome for _L. ferriphilum_. 
