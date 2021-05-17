@@ -21,5 +21,12 @@ For the HTSeq analysis I first used the .sorted.bam files corresponding to the c
 For this, the R-package **DESeq2** was used. The code for the analysis was done on Uppmax, [the script](https://github.com/maijapersson/genome_analysis_lab/blob/main/code/10_deseq.R) with the R-code _generated two plots_.
 
 ## Result
+![ma plot](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/05_diff_exp/deseq_plots/ma_plot.png)
+
+_Figure 1: Ma-plot without shrinkage._
+
+![ma plot shrink](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/05_diff_exp/deseq_plots/ma_plot_shrink.png)
+
+_Figure 2: Ma-plot with shrinking._
 
 ## Discussion
