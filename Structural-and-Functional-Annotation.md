@@ -20,11 +20,11 @@ _Table 1: Results from prokka text file. Shows number of coding sequences, repea
 | tmRNA | 1 |
 | repeat-region | 1 |
 
-The results in Table 1 can be compared to the annotation results from the article. They annotated 2541 genes in total; 6 rRNA genes, 48 tRNA genes, 1 tmRNA gene and 2486 protein encoding genes.
+The results in Table 1 can be compared to the annotation results from the article. They annotated 2541 genes in total; 6 rRNA genes, 48 tRNA genes, 1 tmRNA gene and 2486 protein encoding genes. The results from my annotation also shows that 1147 out of 2620 coding sequences was marked as hypothetical proteins.
 
 ![annotation_igv](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/02_annotation/annotation.PNG)
 
 _Figure 1: A short sequence from the annotation visualization using IGV. The figure shows 5 different protein sequences, some which are hypothetical proteins, e.g NDLFIHCL_01324 and some which has been annotated with names and functions, like acrA._
 
 ## Discussion
-The number of coding genes that was annotated is about 80 more than in the paper. The number of coding sequences is also a lot more than RNA sequences of different kinds. The number of hypothetical protein were 1147, which is a bit less then half of all coding sequences.
+The number of coding genes that was annotated is about 80 more than in the paper. The number of coding sequences is also a lot more than RNA sequences of different kinds. The number of hypothetical protein were 1147, which is a bit less then half of all coding sequences. This could either depend on the database not containing all information needed to annotate the function and name of these genes. Another factor that might have affected the results is the design of the prodigal algorithm e.g. how it decides on which open reading frames to use etc. 
