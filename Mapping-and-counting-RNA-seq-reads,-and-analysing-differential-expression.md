@@ -54,5 +54,9 @@ production of reducing power, reduced carbon dioxide fixation, as well as elevat
 levels of RNA transcripts and proteins involved in heavy metal resistance, with special
 emphasis on copper efflux systems." This conclusion is interesting to compare to the results presented in Table 1. It shows that two cation efflux system proteins (CusB and CusA) are much more expressed in the batch culture (chalcopyrite) than in continuous culture. These proteins are both involved in copper tolerance under anaerobic growth (1). Although these proteins are not mentioned by name in the article I can still conclude that my results align with the conclusion in the article.
 
+For the other two protein in Table 1 that is not hypothetical (sir and aprB) I was not able to find any discussion about those in specific in the article. 
+
+**However, aprB is a part of the Adenylylsulfate reductase enzyme which belongs to the family of oxidoreductases. In the article NADH-quinone oxidoreductase is mentioned as part of the energy conservation in _L. ferriphilum_. **
+
 ## References
 (1) https://www.uniprot.org/uniprot/P77239 Retrived: 2021-05-19
