@@ -46,6 +46,13 @@ Table 1: Table of 10 proteins/genes with the highest difference in gene expressi
 | NDLIFHCL_02481 | cusB_3 (product=Cation efflux system protein CusB) | -5.030 |
 | NDLIFHCL_02483 | cusA_2 (product=Cation efflux system protein CusA) | -4.870 |
 
-
-
 ## Discussion
+
+In the study they came to a conclusion that "Adaptations of Leptospirillum
+ferriphilumT to growth on chalcopyrite included the possibly enhanced
+production of reducing power, reduced carbon dioxide fixation, as well as elevated
+levels of RNA transcripts and proteins involved in heavy metal resistance, with special
+emphasis on copper efflux systems." This conclusion is interesting to compare to the results presented in Table 1. It shows that two cation efflux system proteins (CusB and CusA) are much more expressed in the batch culture (chalcopyrite) than in continuous culture. These proteins are both involved in copper tolerance under anaerobic growth (1).
+
+## References
+(1) https://www.uniprot.org/uniprot/P77239 Retrived: 2021-05-19
