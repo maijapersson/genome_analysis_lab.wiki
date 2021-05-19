@@ -5,6 +5,10 @@ To do a structural and functional annotation I used **Prokka v.1.12**. The analy
 
 In the command I specify the output directory, prefix of the prokka resulting files and also the fasta file with my contigs from the assembly. After running this command I viewed the .gff file alongside the assembly.contigs.fasta file using IGV. 
 
+To count the number of hypothetical protein I used the following command:
+
+`$ grep hypothetical annotation.gff | wc -l`
+
 ## Result
 
 _Table 1: Results from prokka text file. Shows number of coding sequences, repeat-regions, tRNA, rRNA and tmRNA sequences._
@@ -20,6 +24,7 @@ The results in Table 1 can be compared to the annotation results from the articl
 
 ![annotation_igv](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/02_annotation/annotation.PNG)
 
-_Figure 1: A short sequence from the annotation visualization using IGV. The figure shows 5 different protein sequences, some which are hypotetical proteins, e.g NDLFIHCL_01324 and some which has been annotated with names and functions, like acrA._
+_Figure 1: A short sequence from the annotation visualization using IGV. The figure shows 5 different protein sequences, some which are hypothetical proteins, e.g NDLFIHCL_01324 and some which has been annotated with names and functions, like acrA._
 
 ## Discussion
+The number of coding genes that was annotated is about 80 more than in the paper. The number of coding sequences is also a lot more than RNA sequences of different kinds. The number of hypothetical protein were 1147, which is a bit less then half of all coding sequences.
