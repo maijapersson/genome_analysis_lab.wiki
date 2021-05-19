@@ -7,7 +7,7 @@ In the command I specify the output directory, prefix of the prokka resulting fi
 
 To count the number of hypothetical protein I used the following command:
 
-`$ grep hypothetical annotation.gff | wc -l`
+`$ grep "hypothetical protein" annotation.tsv | wc -l`
 
 ## Result
 
