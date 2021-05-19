@@ -18,7 +18,10 @@ Before using HTSeq I indexed the .sorted.bam files by using _samtools index_ whi
 For the HTSeq analysis I first used the .sorted.bam files corresponding to the continous culture to do the couting and then I did the counting for the batch culture. Each file was submitted as a separate batch job and [the script](https://github.com/maijapersson/genome_analysis_lab/blob/main/code/09_counting_htseq.sh) outputs one .txt file with the counting results for each file.
 
 ### Differential expression analysis
-For this, the R-package **DESeq2** was used. The code for the analysis was done on Uppmax, [the script](https://github.com/maijapersson/genome_analysis_lab/blob/main/code/10_deseq.R) with the R-code _generated two plots_.
+For this, the R-package **DESeq2** was used. The code for the analysis was done on Uppmax, [the script](https://github.com/maijapersson/genome_analysis_lab/blob/main/code/10_deseq.R) with the R-code _generated two plots_ and also a .html report with the results displayed in a table. From the report I picked out the 10 most differently expressed protein IDs. To identify the gene names I used the following command, where ID was replaced with the true ID:
+
+`$ grep ID annotation.gff`
+
 
 ## Result
 ![ma plot](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/05_diff_exp/deseq_plots/ma_plot.png)
@@ -29,7 +32,20 @@ _Figure 1: Ma-plot without shrinkage._
 
 _Figure 2: Ma-plot with shrinking._
 
-Table 1: Table of 10 proteins/genes that hade the highest difference in gene expression between batch and continuous cultures.
+Table 1: Table of 10 proteins/genes with the highest difference in gene expression between batch and continuous cultures. I.e. the proteins with the highest and lowest log fold change values. The negative logFC values indicate that the batch culture had the higher expression and a positive value indicates that the continuous culture hade the higher expression.
+| ID | Gene name | logFC | 
+| --- | --- | --- |
+| NDLIFHCL_01941 | sir (product=Sulfite reductase [ferredoxin]) | 5.250 |
+| NDLIFHCL_02445 | hypothetical protein | 5.090 |
+| NDLIFHCL_02442 | hypothetical protein | 5.070 |
+| NDLIFHCL_02443 | hypothetical protein | 4.950 |
+| NDLIFHCL_02441 | hypothetical protein | 4.730 |
+| NDLIFHCL_00397 | aprB (product=Adenylylsulfate reductase subunit beta) | 4.540 |
+| NDLIFHCL_00619 | hypothetical protein | -5.560 |
+| NDLIFHCL_02480 | hypothetical protein | -5.540 |
+| NDLIFHCL_02481 | cusB_3 (product=Cation efflux system protein CusB) | -5.030 |
+| NDLIFHCL_02483 | cusA_2 (product=Cation efflux system protein CusA) | -4.870 |
+
 
 
 ## Discussion
