@@ -29,4 +29,6 @@ _Figure 1: A short sequence from the annotation visualization using IGV. The fig
 ## Discussion
 The number of coding genes that was annotated is about 80 more than in the paper. The number of coding sequences is also a lot more than RNA sequences of different kinds. The number of hypothetical protein were 1147, which is a bit less then half of all coding sequences. This could either depend on the database not containing all information needed to annotate the function and name of these genes. Another factor that might have affected the results is the design of the prodigal algorithm (used by Prokka) e.g. how it decides on which open reading frames to use etc.
 
-For further analysis it would be interesting to make a custom database with the genomes from strains closely related to _L.ferriphilum_. This could perhaps decrease the numbers of hypothetical proteins. 
+In Figure 1 we can also see that most of the genome is made up of coding sequences i.e. there is no "spaces" inbetween genes. This is what I whould expect since this is a prokaryote genome. 
+
+For further analysis it would be interesting to make a custom database with the genomes from strains closely related to _L.ferriphilum_. This could perhaps decrease the numbers of hypothetical proteins in the annotation. 
