@@ -29,4 +29,7 @@ _Figure 1: Ma-plot without shrinkage._
 
 _Figure 2: Ma-plot with shrinking._
 
+Table 1: Table of 10 proteins/genes that hade the highest difference in gene expression between batch and continuous cultures.
+
+
 ## Discussion
