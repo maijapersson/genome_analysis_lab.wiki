@@ -9,4 +9,4 @@ The blastn search resulted in 92.82% sequence identity between the YSK strain an
 _Figure 1: Alignment result between the YSK genome (NCBI Reference Sequence: NZ_CP007243.1) and contig 1. The YSK genome is shown along the y-axis and contig 1 along the x-axis of the dot plot._
 
 ## Discussion
-The sequence similarity between the YSK strain and contig 1 was high. The plot also visualizes the similarities between the sequences. However, at some places there seems to be inversions and also the size of the genomes are differing. 
+The sequence identity between the YSK strain and contig 1 was high (92.82%). Figure 1 also visualizes the similarities between the sequences. However, at some places there seems to be inversions and also the size of the genomes are differing. One inversion that is easy to detect is the one in the area between 1800K and 2M bp.
