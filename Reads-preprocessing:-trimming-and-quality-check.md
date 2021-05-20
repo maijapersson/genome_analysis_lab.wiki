@@ -31,3 +31,5 @@ _Figure 1: Quality results of the reads before trimming._
 _Figure 2: Quality results of the reads after trimming. This plot is from the output file ERR2036629_1P.fq.gz_
 
 ## Discussion
+A comparison between Figure 1 and Figure 2 shows that the quality of the reads improved after using trimmomatic. Before trimming, there were many base pairs in the end of reads that had poor quality (<20). So, by setting TRAILING to 20 I were able to remove the bases with poor read quality in the end of the reads. 
+
