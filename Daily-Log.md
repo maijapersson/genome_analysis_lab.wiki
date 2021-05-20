@@ -32,4 +32,10 @@ Plan for next time:
 ## 2021-05-03
 * I did the RNA counting using HTSeq. 
 * I began trying out the differential expression analysis with DESeq. 
- 
+
+## 2021-05-19
+* Completed the DESeq2 analysis. Selected the most differently expressed proteins and put the results in a table.
+* Wrote discussions about the different analysis and results from them.
+
+## 2021-05-20
+* Wrote discussion on the trimming of RNA reads. 
