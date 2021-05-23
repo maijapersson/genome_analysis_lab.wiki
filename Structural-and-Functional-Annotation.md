@@ -20,7 +20,7 @@ _Table 1: Results from prokka text file. Shows number of coding sequences, repea
 | tmRNA | 1 |
 | repeat-region | 1 |
 
-The results in Table 1 can be compared to the annotation results from the article. They annotated 2541 genes in total; 6 rRNA genes, 48 tRNA genes, 1 tmRNA gene and 2486 protein encoding genes. The results from my annotation also shows that 1147 out of 2620 coding sequences was marked as hypothetical proteins.
+The results in Table 1 can be compared to the annotation results from the article. They annotated 2541 genes in total; 6 rRNA genes, 48 tRNA genes, 1 tmRNA gene and 2486 protein encoding genes. The results from my annotation also show that 1147 out of 2620 coding sequences was marked as hypothetical proteins.
 
 ![annotation_igv](https://github.com/maijapersson/genome_analysis_lab/blob/main/analyses/02_annotation/annotation.PNG)
 
