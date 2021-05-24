@@ -56,7 +56,5 @@ emphasis on copper efflux systems." This conclusion is interesting to compare to
 
 The other two protein in Table 1 that are not hypothetical (sir and aprB) was not mentioned in specific in the article. 
 
-**However, aprB is a part of the Adenylylsulfate reductase enzyme which belongs to the family of oxidoreductases. In the article NADH-quinone oxidoreductase is mentioned as part of the energy conservation in _L. ferriphilum_.**
-
 ## References
 (1) https://www.uniprot.org/uniprot/P77239 Retrived: 2021-05-19
