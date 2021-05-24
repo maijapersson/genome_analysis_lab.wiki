@@ -11,7 +11,7 @@ With the results from _grep_ I used _head_ to transfer the protein information i
 
 `$ head --lines=2681 analyses/02_annotation/prokka/annotation.gff > analyses/04_mapping_counting/annotation_wo_ns.gff`
 
-Since the study had to different cultures of _L.ferriphilum_, one where the bacterium were growing in continous culture and one in batch culture. From the experiment they got RNA-seq counts from 3 of the continous cultures and from 2 of the batch cultures. In the metadata it seems that each culture have two .fastq.gz files, which concludes in 10 files.
+Since the study had two different cultures of _L.ferriphilum_, one where the bacterium were growing in continous culture and one in batch culture. From the experiment they got RNA-seq counts from 3 of the continous cultures and from 2 of the batch cultures. In the metadata it seems that each culture have two .fastq.gz files, which concludes in 10 files.
 
 Before using HTSeq I indexed the .sorted.bam files by using _samtools index_ which resulted in .bai files.
 
