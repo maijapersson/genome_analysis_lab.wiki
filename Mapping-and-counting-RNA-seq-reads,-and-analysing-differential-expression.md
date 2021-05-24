@@ -52,7 +52,7 @@ In the study they came to a conclusion that "Adaptations of _Leptospirillum_
 _ferriphilum_ to growth on chalcopyrite included the possibly enhanced
 production of reducing power, reduced carbon dioxide fixation, as well as elevated
 levels of RNA transcripts and proteins involved in heavy metal resistance, with special
-emphasis on copper efflux systems." This conclusion is interesting to compare to the results presented in Table 1. It shows that two cation efflux system proteins (CusB and CusA) are much more expressed in the batch culture (chalcopyrite) than in continuous culture. These proteins are both involved in copper tolerance under anaerobic growth (1). Although these proteins are not mentioned by name in the article I can still conclude that my results align with the conclusion in the article.
+emphasis on copper efflux systems." This conclusion is interesting to compare to the results presented in Table 1. It shows that two cation efflux system proteins (CusB and CusA) are much more expressed in the batch culture (chalcopyrite) than in continuous culture. These proteins are both involved in copper tolerance under anaerobic growth (1). Although these proteins are not mentioned by name in the article I can still conclude that my results align with the conclusion in the article regarding the elevated levels of proteins involved in heavy metal resistance.
 
 The other two protein in Table 1 that are not hypothetical (sir and aprB) was not mentioned in specific in the article. 
 
